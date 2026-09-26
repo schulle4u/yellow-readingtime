@@ -2,7 +2,7 @@
 // Readingtime extension, https://github.com/schulle4u/yellow-readingtime
 
 class YellowReadingtime {
-    const VERSION = "0.9.1";
+    const VERSION = "1.0.1";
     public $yellow;         // access to API
     
     // Handle initialisation

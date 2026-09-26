@@ -1,4 +1,4 @@
-# Readingtime 0.9.1
+# Readingtime 1.0.1
 
 Zeigt die geschätzte Lesezeit für den Seiteninhalt an. Entwickelt von Steffen Schultz.
 

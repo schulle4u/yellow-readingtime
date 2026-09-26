@@ -1,4 +1,4 @@
-# Readingtime 0.9.1
+# Readingtime 1.0.1
 
 Show estimated reading time for page content. Developed by Steffen Schultz.
 
