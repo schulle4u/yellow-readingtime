@@ -59,9 +59,3 @@ Blog page layout to automatically show an estimated reading time:
 The following setting can be configured in file `system/extensions/yellow-system.ini`:
 
 `ReadingtimeWordsPerMinute` = number of words per minute to calculate the estimated reading time  
-
-## Acknowledgements
-
-Thanks to the Datenstrom Yellow community for help and feedback!
-
-Do you have questions? [Get help](https://datenstrom.se/yellow/help/).

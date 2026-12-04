@@ -59,9 +59,3 @@ Blogseiten-Layout um die ungefähre Lesezeit automatisch anzuzeigen:
 Die folgende Einstellung kann in der Datei `system/extensions/yellow-system.ini` vorgenommen werden:
 
 `ReadingtimeWordsPerMinute` = Die Anzahl Wörter pro Minute, die zur Berechnung der Lesezeit verwendet wird  
-
-## Danksagung
-
-Vielen Dank an die Datenstrom-Yellow-Gemeinschaft für Hilfe und Feedback!
-
-Hast du Fragen? [Hilfe finden](https://datenstrom.se/de/yellow/help/).
