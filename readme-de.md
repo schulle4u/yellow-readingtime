@@ -1,6 +1,6 @@
 # Readingtime 1.0.1
 
-Zeigt die geschätzte Lesezeit für den Seiteninhalt an. Entwickelt von Steffen Schultz.
+Zeigt die geschätzte Lesezeit für den Seiteninhalt an. Erweiterung für Yellow. Entwickelt von Steffen Schultz.
 
 <p align="center"><img src="screenshot.png" alt="Bildschirmfoto"></p>
 

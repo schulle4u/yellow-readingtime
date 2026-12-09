@@ -1,6 +1,6 @@
 # Readingtime 1.0.1
 
-Show estimated reading time for page content. Developed by Steffen Schultz.
+Show estimated reading time for page content. Extension for Yellow. Developed by Steffen Schultz.
 
 <p align="center"><img src="screenshot.png" alt="Screenshot"></p>
 
